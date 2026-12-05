@@ -1,0 +1,10 @@
+requests
+pillow
+numpy
+faster-whisper
+opencv-python
+yt-dlp
+
+# optional
+# insightface + onnxruntime   eyeline.py check (gaze measurement)
+# demucs                      strip music or laughter beds from a take (run in its own venv)

@@ -1,0 +1,12 @@
+{
+  "prompt_file": "prompt.txt",
+  "duration_secs": 8,
+  "height": 1440,
+  "aspect_ratio": "16:9",
+  "refs": {
+    "image1": "plates/A.png",
+    "image2": "../_library/guests/<guest>/real-face-sheet.jpg",
+    "video1": "../_library/guests/<guest>/voice.mp4",
+    "audio1": "../_library/guests/<guest>/voice.mp3"
+  }
+}

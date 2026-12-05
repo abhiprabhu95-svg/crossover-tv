@@ -1,0 +1,11 @@
+{
+  "name": "crossover-tv",
+  "owner": { "name": "Crossover-TV" },
+  "plugins": [
+    {
+      "name": "crossover-tv",
+      "source": "./",
+      "description": "Live-action AI sitcom crossover episodes, from pitch to cover."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<N>-second live-action fictional AI comedy parody of the US sitcom <Show>, <era and camera look>. One continuous shot, no cuts. No captions, no logos, no music, no laugh track, no laughter, no audience.
+
+The video starts exactly on the start frame and keeps its <room details>, framing and <light>: <who is in frame, wardrobe>. <Camera: locked / faint handheld drift, no zoom, no pan, no reframing>.
+
+<Gaze: he looks at <listener>, <screen direction from eyeline.py>, never into the lens.>
+
+0.0-0.4s: <opening state>.
+0.4-<t>s: He says exactly: "<line>" <delivery in a few plain words>, starting by <t>s and finished by <t>s.
+<t>-<N>s: <the hold to the last frame>.
+
+His voice: <plain description>. Only he speaks; no other voice. Only a very quiet <room> tone. Protect first: the exact line, <the gaze>, then his face and outfit as in the start frame.

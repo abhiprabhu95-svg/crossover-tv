@@ -1,0 +1,18 @@
+{
+  "_doc": "Map from above. x grows to the wide shot's screen-right, y grows away from the wide camera. Run: eyeline.py plan eyelines.json",
+  "seats": {
+    "guest": [0.0, 2.0],
+    "host": [-1.2, 2.4],
+    "superfan": [0.6, 2.6]
+  },
+  "setups": {
+    "W": {"cam": [0.0, -1.5]},
+    "A": {"cam": [0.8, 0.6]},
+    "B": {"cam": [-1.4, 0.8]}
+  },
+  "clips": [
+    {"clip": "1a", "setup": "W", "speaker": "host", "to": ["guest"]},
+    {"clip": "1b", "setup": "B", "speaker": "guest", "to": ["host"]},
+    {"clip": "2a", "setup": "A", "speaker": "host", "to": ["guest"]}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "library": "the-office",
+  "note": "Build with: python scripts/refs.py build reference/shows/the-office.recipe.json   Times are seconds in the full source video. Only the listed seconds (plus a small margin) are downloaded.",
+  "characters": {
+    "michael": [
+      {"out": "look.jpg", "kind": "still", "url": "https://www.youtube.com/watch?v=nxD1LAOabAw", "at": 4.0,
+       "use": "Michael Scott, early series: face, slicked hair, white shirt, patterned tie, talking-head framing"},
+      {"out": "voice.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=nxD1LAOabAw", "start": 0.05, "seconds": 6.0,
+       "mood": "pleased, bragging talking head",
+       "reference_words": "People say, I am the best boss. They go, God, we've never worked in a place like this before. You're hilarious."},
+      {"out": "s4-look.jpg", "kind": "still", "url": "https://www.youtube.com/watch?v=jqfD_MyfYWM", "at": 5.0,
+       "use": "Michael, seasons 3-4: fuller side-parted hair, navy suit jacket, blue striped shirt, patterned tie"},
+      {"out": "s4-voice.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=jqfD_MyfYWM", "start": 0.0, "seconds": 6.1,
+       "mood": "earnest, needy talking head",
+       "reference_words": "Do I need to be liked? Absolutely not. I like to be liked. I enjoy being liked."}
+    ],
+    "dwight": [
+      {"out": "look.jpg", "kind": "still", "url": "https://www.youtube.com/watch?v=nxD1LAOabAw", "at": 20.4,
+       "use": "Dwight Schrute: face, glasses, center-parted hair, gray-blue shirt, talking-head framing"},
+      {"out": "voice.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=nxD1LAOabAw", "start": 20.1, "seconds": 6.0,
+       "mood": "defensive, self-important talking head",
+       "reference_words": "Downsizing? I have no problem with that. I have been recommending downsizing since I first got here."}
+    ],
+    "jim": [
+      {"out": "look.jpg", "kind": "still", "url": "https://www.youtube.com/watch?v=cmJudQW0GwM", "at": 4.8,
+       "use": "Jim Halpert alone at his desk: face, tousled hair, white shirt, dark tie"},
+      {"out": "reaction.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=cmJudQW0GwM", "start": 0.1, "seconds": 2.1, "mute": true,
+       "use": "silent reaction and look to camera; two quick shots with Dwight at the edge, so the prompt must say: ignore other people at the edges"}
+    ],
+    "prison-mike": [
+      {"out": "look.jpg", "kind": "still", "url": "https://www.youtube.com/watch?v=a7RoP1LKMeM", "at": 90.0,
+       "use": "Prison Mike: Michael in a purple paisley bandana tied over his hair, navy suit, patterned tie, scowl"},
+      {"out": "voice.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=a7RoP1LKMeM", "start": 85.5, "seconds": 6.0,
+       "mood": "gruff tough-guy Prison Mike voice, lecturing",
+       "reference_words": "...is what I'm saying. It's not like you can go home and recharge your batteries and come back in the morning and be with your..."},
+      {"out": "tying.mp4", "kind": "clip", "url": "https://www.youtube.com/watch?v=a7RoP1LKMeM", "start": 30.3, "seconds": 4.0, "mute": true,
+       "use": "Michael bent over tying the bandana on, then coming up. Action reference for the transformation."}
+    ],
+    "toby": [
+      {"out": "look.jpg", "kind": "image", "url": "https://static.tvmaze.com/uploads/images/original_untouched/4/11329.jpg",
+       "use": "Toby Flenderson headshot. Used so far only as a printed photo prop; no voice reference yet"}
+    ]
+  }
+}

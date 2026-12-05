@@ -1,0 +1,13 @@
+<N>-second live-action fictional AI comedy parody of the US sitcom <Show>, <era and camera look>. One continuous shot, no cuts. No captions, no logos, no music, no laugh track, no laughter, no audience.
+
+@image1 is the exact frame this shot must match from its first frame to the last: <setup, room, framing, light, wardrobe>. Locked camera, no zoom, no pan, no reframing. <Nobody else in the shot; what the frame edges show.>
+
+@image2: his face; all crops are the same man. @video1: his mannerisms and delivery only; ignore its room, clothes and lighting. @audio1: his voice, <plain description>. Use it as voice conditioning for the new line and never repeat the reference words.
+
+<Gaze: listener, direction; "someone behind the camera, completely out of the shot" when the listener must not appear.>
+
+0.0-0.6s: <opening state>.
+0.6-<t>s: He says exactly: "<line>" <delivery>, finished by <t>s.
+<t>-<N>s: <hold>.
+
+Only he speaks; no other voice. Only a very quiet <room> tone. Protect first: the exact line, his referenced voice, <the gaze>, then his face as in @image1.

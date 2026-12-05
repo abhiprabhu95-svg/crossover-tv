@@ -24,14 +24,14 @@ is generated before the pitch and the script are approved.
 **As a plugin** (recommended, updates with `/plugin`):
 
 ```
-/plugin marketplace add <your-github-user>/crossover-tv
+/plugin marketplace add abhiprabhu95-svg/crossover-tv
 /plugin install crossover-tv@crossover-tv
 ```
 
 **Or as a plain skill:** clone the repo and copy (or link) `skills/crossover-tv/` to `~/.claude/skills/crossover-tv/`.
 
 ```bash
-git clone https://github.com/<your-github-user>/crossover-tv.git
+git clone https://github.com/abhiprabhu95-svg/crossover-tv.git
 cp -r crossover-tv/skills/crossover-tv ~/.claude/skills/
 ```
 

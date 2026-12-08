@@ -1,6 +1,6 @@
 # Writing a clip prompt
 
-One clip, one prompt. Full worked prompts are in `prompts-proven.md`; fill-in templates in `templates/`.
+One clip, one prompt. Real prompts, for structure only, are in `examples/prompt-examples.md`; fill-in templates in `templates/`.
 
 ## Anatomy (all models)
 
@@ -37,7 +37,7 @@ Five blocks, in this order:
   behind the camera, completely out of the shot" keeps phantom shoulders out of the frame.
 - **Nothing extra in frame:** "Nobody else in the shot." "The left edge shows only <what the plate shows>."
 - **Pronunciation:** respell inside the line only if needed, never as a quoted note beside it (a quoted respelling
-  got spoken). "Arijit (said AR-ih-jit)" as a parenthesis outside the quotes is safe on MAGI-2.
+  got spoken). "<Name> (said NAME-syl-la-bles)" as a parenthesis outside the quotes is safe on MAGI-2.
 - **Absurd sensitive words** (kidnapping, weapons) get one plain sentence that it is an absurd fictional
   conversation and nothing is depicted.
 - **Keep the don'ts** on reference-video models. These are not positive-only image prompts.

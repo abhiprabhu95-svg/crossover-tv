@@ -5,7 +5,7 @@
 `live-action fictional AI comedy parody of the US sitcom The Office, 2006 single-camera mockumentary look` at
 Dunder Mifflin, Scranton. Seasons 2-4 by default (Michael with the fuller seasons 3-4 hair and navy suit); decide per episode.
 
-Run seven times. Format: mockumentary. Looks into the lens and talking heads are part of the grammar.
+Format: mockumentary. Looks into the lens and talking heads are part of the grammar.
 
 ## Camera grammar
 
@@ -77,13 +77,3 @@ Voice clips are level-lifted to a -3 dBFS peak by `refs.py clip` (the raw clips 
 
 A different mood needs a different clip of the same character: Michael announcing something to the room,
 Dwight shouting, Jim actually speaking. Add them beside the first as `voice-<mood>.mp4`.
-
-## Guests
-
-| Guest | Look | Face | Voice | Library folder |
-|---|---|---|---|---|
-| Raavan (Yash) | approved office frame from the director's cut (`office-look.jpg`); original was the official trailer youtube.com/watch?v=74nF-FWAS6M at 152 s, right 52% of frame | THR India interview youtube.com/watch?v=hhqTOktrsAc, frame near 77.5 s, logo cropped out | same interview, 74.9-79.1 s: natural Indian English, calm, deep, matter-of-fact | `guests/raavan-yash` |
-
-Raavan lines that keep him right: "thick black beard, long dark hair, forehead markings, tall ornate gold
-crown, intricate gold armor, one visible head", "natural conversational voice, not a theatrical growl",
-"lowering his crown to clear the doorframe", "armor looks physically present in mundane office light".

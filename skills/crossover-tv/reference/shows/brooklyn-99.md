@@ -1,7 +1,6 @@
 # Show pack: Brooklyn Nine-Nine
 
-Run three times (a CID officer, a comedy trio in two parts, an action star). Sets below are written from real
-frames used on those episodes.
+Sets below are written from real frames.
 
 ## World line
 
@@ -35,7 +34,7 @@ frames used on those episodes.
 |---|---|---|---|
 | Raymond Holt (Andre Braugher) | authority, deadpan | close-cropped grey hair, dark suit, white shirt, tie, upright and still | deep, precise, completely flat; no facial movement while speaking |
 | Jake Peralta (Andy Samberg) | zealot, interrogator | short dark messy hair, **clean-shaven**, leather jacket over a navy hoodie or button-up, badge on belt | fast, boyish, sarcastic; big eyes, quick grins |
-| Terry Jeffords (Terry Crews) | authority, superfan of his own yogurt | shaved head, very muscular, shirt, tie and suspenders | loud, sincere, speaks of himself in the third person ("Terry's yogurt", "Terry's briefing") |
+| Terry Jeffords (Terry Crews) | authority | shaved head, very muscular, shirt, tie and suspenders | loud, sincere, speaks of himself in the third person ("Terry's yogurt", "Terry's briefing") |
 | Amy Santiago (Melissa Fumero) | prim one | dark hair back, blouse and blazer, binder in hand | precise, eager; dating Jake in season 3 ("She's my girlfriend" lands) |
 | Charles Boyle (Joe Lo Truglio) | superfan, wildcard | short dark hair, sweater vest or cardigan | gushing, food metaphors ("He blends like my grandmother cooked") |
 | Rosa Diaz (Stephanie Beatriz) | deadpan reactor | dark hair, leather jacket, black | one flat line ("I like him") |
@@ -48,11 +47,3 @@ Rosa and Charles need real-face sheets before first use.
 - A cop show: uniforms, holsters, badges and guns trip moderation on some models. Detectives in plain clothes; the
   premise never needs a weapon.
 - Never let anyone look into the lens; it breaks the format.
-
-## Guests that ran
-
-| Guest | Look | Voice |
-|---|---|---|
-| ACP Pradyuman (Shivaji Satam, CID) | his series-two look | natural Hindi from a sit-down interview; speaks only Hindi, nobody reacts to the language |
-| Raju, Shyam, Baburao (Hera Pheri) | the film costumes, real-face sheets per actor | Hindi; angry lines from real angry clips of each actor |
-| Singham (Ajay Devgn) | a plain-clothes look the director picked (no uniform, no holster) | calm Hindi like the actor in a sit-down interview, never the film roar |

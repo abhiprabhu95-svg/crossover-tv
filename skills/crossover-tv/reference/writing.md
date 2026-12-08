@@ -1,153 +1,177 @@
-# The writers' room: zones, hooks, scripts
+# The writers' room
 
-The script is the episode. The best-received episodes all had one thing in common: a premise the audience already
-half-believes, played completely straight by characters who stay exactly themselves. Nothing is generated before
-the director approves the pitch and then the script.
+Scripts come from a method, not from memory. The room researches the guest, reads the show's comic engines, runs
+them through the formula library (`formulas.md`), tests every premise, and only then writes lines. Nothing is
+generated before the user approves the pitch and then the script.
 
-## 1. The pairing: guest x show x zone
+## Anti-anchoring rules (read first)
 
-Every episode is three choices. Pitch them together.
+- **Never pitch from precedent.** Do not reuse or lightly re-skin a premise, joke, line, guest pairing or button
+  from the examples folder, the show packs, or earlier in the session. Examples exist to show prompt structure only.
+- **Breadth before depth.** Generate wide (at least 12 raw premises across at least 5 formulas and 3 dossier
+  buckets) before narrowing. Never pitch three variations of one idea.
+- **The guest's real persona is the raw material,** researched fresh each time, not recalled from a list.
+- **Formulas are machines, not answers.** If a premise could be pasted onto a different guest unchanged, it is
+  too generic: rewrite it around something only this guest has.
+- **Vary across a series.** If the user has made other episodes, ask what they were (or read their notes if they
+  point you to them) and avoid the same formula, structure and button back to back.
 
-- **Guest:** a real person or a famous character with a public persona the audience knows in one sentence.
-- **Show:** the world they walk into (any show; see `show-adaptation.md`).
-- **Zone:** where the joke comes from. Cast a wide net across zones; the best pitches usually cross two.
+## Step 0 · The brief
 
-| Zone | The guest's ... becomes a mundane problem | Example that ran |
-|---|---|---|
-| **Meme / internet lore** | a running joke about them online | A composer who "appears in everyone's year-end music recap" is interrogated for it |
-| **Platform moment** | a feature or season everyone is posting about right now | The recap app's new "audio twin" feature becomes an office regular's personal outrage |
-| **Signature role** | their most famous film or TV character | A CID officer runs a stolen-yogurt case with his catchphrase procedure |
-| **Myth and epic** | a legend's defining trait | A ten-headed king is "finally someone who can multitask" |
-| **Public persona** | how they are known off screen | A celebrity famous for paid photo appearances is booked for one photo |
-| **Catchphrase and canon** | the show's own catchphrases, family, running gags | A star becomes the host's secret half-brother; the catchphrase is split between them |
-| **Language and mishearing** | a bilingual pun the show's cast cannot hear | "How 'bout you?" heard as "boat" |
-| **Sport and craft** | the mechanics of what they do | A cricket captain runs a team meeting like a death over |
-| **Routine and body** | their famous habits | An action star blends a protein shake through a briefing |
-| **Trend tie-in** | this week's news, season, release | Ride it only when the joke works without it |
+Ask only what is missing, in one message:
 
-Pitch rules:
+| Field | Default if not given |
+|---|---|
+| Guest(s) | suggest 5 whose public persona collides well with the show's engines (Step 2), across different fields |
+| Show(s) | suggest 3 whose comic engines fit the guest |
+| Length | 30-45 s |
+| Aspect | 16:9 episode (9:16 reel if asked) |
+| Language | English; guest lines in their own language if that is the joke |
+| Tone | understated, deadpan, played straight |
+| Limits | brand rules, people or topics to avoid |
 
-- **Two or three options per joke** and per cold close. The director has turned down whole drafts as "weak
-  script. Not fun"; more options, not more polish.
-- **Run the critic** (section 6) on every candidate before it reaches the director. Never pad a list with weak ones.
-- **Research a trend before using it.** For a platform moment, find what the feature actually is this year and
-  build on the real thing.
-- **Use the exact public name** of the thing ("Spotify Wrapped", not just "Wrapped").
+## Step 1 · The guest dossier
 
-## 2. The hook frame
+Research the guest now (web search when available). List twelve known-fors across these buckets, each with a
+one-line fact:
 
-The first frame decides whether anyone watches. Rules from finished episodes:
+| Bucket | Look for |
+|---|---|
+| Identity | what they do; how the public describes them in one phrase |
+| Signature | catchphrase, famous role, look, prop, pose |
+| Behaviour | habits, rituals, quirks, how they talk and move |
+| Lore | defining stories, legends, records, origin |
+| Internet | memes, nicknames, running jokes about them; check they are current |
+| Now | this month's release, news, season, platform moment |
+| Voice | accent, pace, energy in a relaxed interview |
 
-- **Frame 1 shows the guest and the host together,** in the show's most recognisable room, already mid-scene. "The
-  opening needs Holt and Pradyuman in the same frame." An episode was rebuilt to open on a wide with all three
-  leads visible.
-- **Open on someone already speaking,** never on a walk-in or a door. Walk-ins were trimmed off in every edit.
-- **The first line states the premise** in the show character's voice, within about 5 s: "Every December, you
-  appear in literally everyone's Spotify Wrapped. Explain!"
-- **The guest's first answer is the first laugh,** calm and short: "I didn't appear. I was always there."
-- **Hook staging:** the host's most characteristic pose (the interrogator leaning on his fists, the boss beaming
-  behind the guest) and the guest's most recognisable look. Faces big enough to read on a phone.
-- **A cold open may flip the order:** the funniest image first, then "fifteen minutes earlier".
+Score each known-for on **universality** (how many viewers get it in one second, 1-5) and **comic charge** (how
+much it can be pushed, 1-5). Drop anything touching tragedy, health, family, religion, politics, legal trouble or
+the body. Keep the top six.
 
-## 3. The beat engine
+Write the **audience belief:** the one sentence everyone "knows" about the guest. The best premises take this
+sentence literally.
 
-Most episodes are 35-60 s, 8-14 clips. The shape that keeps working:
+## Step 2 · The show engine
 
-1. **Hook (0-6 s):** premise line in the show's world, guest's deadpan answer.
-2. **Escalation (6-20 s):** the show character presses with "evidence" in character (printouts slammed on the
-   table, a procedure, a roll call). The guest answers once more, calmer than before. A crash zoom to a reacting
-   regular, one line.
-3. **Cutaway (talking head or another regular, 6-10 s):** a second angle on the premise, ideally a fresh real-world
-   detail, given to a regular whose character makes it funnier (the prim one outraged, the boss starstruck).
-4. **Turn (10-15 s):** the premise widens: a second guest appears, or the stakes flip.
-5. **Cold close (5-8 s):** a silent beat or a one-line threat that sets up the next episode ("You're next." to the
-   second guest), ending on a reaction with a crash zoom.
+From the show pack (or build one with `show-adaptation.md`), list:
 
-Each regular gets one line or one reaction that is purely them. One reaction line per regular, in character, beats
-three lines from the lead.
+- **Comic engines:** how this show makes jokes (talking-head contradiction, look to camera, the meeting, HR, the
+  interrogation room, the booth banter, the cold open, the catchphrase, the rule of three).
+- **Rituals:** recurring situations a guest can disrupt (the briefing, the conference room, the bar booth, the
+  morning meeting).
+- **Cast jobs:** who is the authority, zealot, superfan, deadpan reactor, prim one, wildcard.
+- **Canon hooks:** catchphrases, relationships, running gags casual viewers know.
 
-## 4. Writing the joke
+## Step 3 · Collide
 
-What the director approved and rejected, across episodes. Treat as taste until told otherwise:
+For each of the top six known-fors, run at least two formulas from `formulas.md` against the show's engines and
+rituals. Write each result as a one-sentence premise:
 
-- **Works:** the guest's lore becomes a mundane office or precinct problem and everyone plays it straight. The show
-  character stays fully in character (the boss wants rid of HR, the zealot investigates, the sergeant guards his
-  yogurt). The guest speaks like themselves in a relaxed interview, never in their film voice.
-- **Works:** a regular's canon relationship or catchphrase as the button ("Okay! She's my girlfriend.").
-- **Works:** a silent ending: a look to camera, a photo slid across a desk, a freeze mid-sip, a stare. A silent hold
-  was judged funnier than a button line.
-- **Rejected:** on-the-nose power lines, wordy puns, the guest acting like a villain instead of a newcomer, product
-  praise (a product is used in character and nobody praises it), business before a line ("i dont want the drinking
-  intercut. Directly ..."), a regular physically handling the guest ("take his hands off him").
-- **Original dialogue only.** No recycled lines from the show or from the reference clips.
-- **Lock the director's own lines verbatim** when they give them.
+> **When <guest + known-for> meets <show ritual>, <show character> treats it as <frame>.**
 
-Delivery notes that go into every script:
+Aim for 12-20 raw premises. Tag each with its formula, bucket and structure.
 
-- Sitcom delivery is **fast and understated.** No widened eyes, raised brows or dramatic beats. A finish time for
-  every line.
-- **Write the intention,** not only the words ("anticipative, like he wants someone to complete it for him").
-- **Spelling steers the read.** A hyphen or an ellipsis becomes a pause ("suit-up" paused three times; write
-  "suitup"). Write a short line as one breath.
-- **Stretched or partial words:** write the whole word and cut on the syllable.
-- **Captions sell a mishearing:** spell the caption the way the joke needs it.
+## Step 4 · Test the premises
 
-## 5. Speech budget and clip shapes
+A premise survives only if it passes all six:
 
-About **2 words per second** of the window a character gets, plus a 0.7 s hold after the line. A 15 s clip
-carries 22-28 spoken words in total. Over budget and the model drops or slurs the last line.
+1. **One-second read:** a casual viewer gets the reference instantly.
+2. **In-character motive:** the show character has a real, in-character reason to act.
+3. **Guest stays themself:** calm, dignified, never a villain; the comedy comes from the collision, not from
+   mocking them.
+4. **Picture:** there is a hook frame you can describe in one shot (Step 6).
+5. **Room to escalate:** at least three steps that get bigger.
+6. **Only-this-guest:** swap in another celebrity and it stops working.
 
-- **One speaker per clip when the voice matters.** Two speakers in one clip swapped voices.
-- **About 5-8 s per clip,** one line each; a talking head gets its own clip.
-- **Two speakers plus one silent reactor is the ceiling** per clip on reference models.
-- **Merging is allowed** when it is one beat: a line, an in-camera crash zoom, the reply.
-- Generate a little longer than the slot with a settled hold at the end, so the edit has room.
+## Step 5 · Beat sheet
 
-Clip shapes that work:
+Pick a structure from `formulas.md` for the length, then write beats, each one line, each owned by one character:
 
-| Shape | Speakers | Notes |
-|---|---|---|
-| Wide hook | 1 + silent leads | All leads in frame, one premise line |
-| Single with line | 1 | The workhorse; plate-matched |
-| Line + crash zoom + reply | 2 | One beat merged; the zoom is a timed beat |
-| Talking head | 1 | Own spot per person, eyes just beside the lens, no table |
-| Silent reaction / freeze | 0 | Start-frame model, cheap, often the button |
-| Wide physical payoff | 0-1 | High five, clink; side characters doing something small |
+1. **Hook** (0-6 s): the premise line in the show character's voice, with the guest in frame.
+2. **Deflation:** the guest's calm answer, the first laugh. It is funnier than the setup.
+3. **Escalation x3:** pattern, confirmation, break. Each beat bigger; each regular gets one beat that is purely them.
+4. **Turn:** the premise widens or flips (a second guest, a reversal, the cover-up exposed).
+5. **Button:** from the buttons list. Prefer a silent beat or one flat line.
 
-## 6. The critic pass
+## Step 6 · The hook frame
 
-Before pitching, score every candidate 1-10 on four axes, honestly, as an outside reader would:
+The first frame decides whether anyone watches.
+
+- **The guest and the host together in frame 1,** in the show's most recognisable room, already mid-scene. No
+  walk-ins, no establishing shots.
+- **Open on someone already speaking;** the premise is stated within about 5 s.
+- **The host's most characteristic pose** and the guest's most recognisable look; faces big enough to read on a
+  phone.
+- **A cold open may flip it:** the funniest image first, then "earlier".
+- For 9:16: the same, stacked vertically, faces in the centre band.
+
+## Step 7 · Lines
+
+Write the dialogue, then run these passes:
+
+1. **Specificity:** replace every generic noun with the most specific true one.
+2. **Voice test:** cover the names. Can you tell who says each line? If not, rewrite it in their voice.
+3. **Reversal:** the guest's line should flip the expectation set by the line before.
+4. **Compression:** cut every word that does not change the meaning. Short lines land; long lines get slurred.
+5. **Callback:** can the button echo the hook in a new context?
+6. **Delivery notes:** fast and understated. Write the intention ("anticipating", "offended by one detail"), never
+   "widened eyes" or "a beat".
+7. **Spelling for the model:** hyphens and ellipses become pauses; write short lines as one breath; spell
+   catchphrases the way they should sound; spell a misheard word in the caption so the joke reads.
+
+Original dialogue only. Never lines from the show or from the reference clips. If the user gives lines, lock them
+verbatim.
+
+## Step 8 · The critic
+
+Score every candidate 1-10, as an outside reader:
 
 | Axis | Question |
 |---|---|
-| **Logic** | Does the premise make sense in one sentence, and does the show character have a real reason to act? |
-| **Humour** | Is there a real laugh, not just a reference? Is the guest's line funnier than the setup? |
-| **Shareability** | Would someone send it to a friend who knows the guest? Is frame 1 readable on a phone? |
-| **Context** | Does it fit both the guest's actual persona and the show's actual characters? |
+| Logic | Does it make sense in one sentence, with an in-character motive? |
+| Humour | Is there a real laugh, and is the guest's line the funniest? |
+| Shareability | Would someone send it to a friend who knows the guest? Is frame 1 readable on a phone? |
+| Fit | Does it fit both the guest's actual persona and the show's actual characters? |
+| Originality | Is it built from this guest's dossier, not re-skinned from an example or an earlier pitch? |
 
-Keep a candidate only if every score is at least 7 and the average at least 7.5. Show the scores in one line
-beside each pitch. If nothing passes, say so and pitch again; never pad.
+Keep a candidate only if every score is at least 7 and the average is at least 7.5. If fewer than three pass, go
+back to Step 3. Never pad.
 
-## 7. Scripts that worked
+## Step 9 · The pitch
 
-Shapes from finished episodes (full lessons in `lessons-log.md`):
+Show three pitches, each from a different formula. For each:
 
-- **Composer x The Office (Spotify Wrapped interrogation).** Dwight grills Pritam in the conference room for
-  being in everyone's Wrapped; "Well, I do rap sometimes" into a crash zoom on Michael's "Can I get the link?";
-  Angela's audio-twin talking head ("I have nothing in common with that child of satan"); Michael's "Pritam is the
-  lightning, Arijit is the thunder"; Arijit at reception; Dwight's talking head on Arijit's "retirement"; cold
-  close "You're next." with an in-camera crash zoom. Meme + platform moment, second guest as the cold close.
-- **CID officer x Brooklyn 99 (stolen yogurt).** Holt introduces him; "Someone in this room is hiding something";
-  he reads the missing spoon; "Terry, break the door"; Jake inside with the yogurt: "Okay. This looks bad." Signature
-  procedure applied to a petty crime; he speaks only Hindi and nobody reacts to the language.
-- **Comedy trio x Brooklyn 99 (interrogation).** One blames the other, the other denies, Jake asks the third "How
-  'bout you?", he hears "boat". Crash zoom on Jake, silent hold. Part two repeats the device ("binder" heard as
-  "bandar") and ends on a regular's canon relationship.
-- **Action star x Brooklyn 99 (the briefing).** He blends a protein shake through Terry's briefing; one in-character
-  reaction per regular; button: Terry and the guest clink shakes.
-- **Star x HIMYM (the second brother).** Barney introduces his secret half-brother ("Mom travelled. A lot."); the
-  guest's recent spy role becomes "It's classified"; the catchphrase is split between them; high-five wide.
-- **Celebrity x HIMYM (the booking).** Barney books a celebrity famous for paid photo appearances; mostly silent
-  physical payoff; 26 words in total.
-- **Myth king x The Office (the new hire).** "Ten heads. Finally, someone who can multitask." The kidnapping lore
-  becomes "I'm trying to move on". Ends on Michael sliding HR's headshot across the desk.
+```
+<Title> · <formula> + <structure> · <length>
+Premise: <one sentence>
+Hook frame: <who, where, pose, first line>
+Beats: 1. ... 2. ... 3. ... 4. ... 5. ...
+Two sample lines: <host line> / <guest line>
+Button: <type and the moment>
+Cast: <guest> + <regulars with jobs> · about <N> clips
+Scores: logic 8 · humour 8 · share 9 · fit 8 · original 8
+Risks: <moderation, likeness, language, anything>
+```
+
+Offer two or three options for the cold close of the chosen pitch. Then write the full script
+(`templates/script.md`) and wait for approval.
+
+## Speech budget and clip shapes
+
+About **2 words per second** of a character's window, plus a 0.7 s hold after the line. Over budget and the model
+drops or slurs the last words.
+
+- **One speaker per clip when the voice matters.** Two voiced speakers in one clip can swap voices.
+- **About 5-8 s per clip,** one line each; a talking head gets its own clip.
+- **Merging is fine when it is one beat:** a line, an in-camera crash zoom, the reply.
+- **Generate a little longer than the slot,** with a settled hold at the end, so the edit has room.
+
+| Clip shape | Speakers | Use |
+|---|---|---|
+| Hook wide | 1 + silent leads | everyone in frame, the premise line |
+| Single with line | 1 | the workhorse; plate-matched |
+| Line + crash zoom + reply | 2 | one beat merged |
+| Talking head | 1 | own spot per person (mockumentary only) |
+| Silent reaction or freeze | 0 | the button, cheap |
+| Wide physical payoff | 0-1 | a high five, a clink; side characters doing something small |

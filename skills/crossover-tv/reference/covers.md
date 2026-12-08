@@ -7,21 +7,19 @@
 - **9:16** (1536x2752 or 1440x2560), generated natively at 2K on an image model (Nano Banana 2.1 by default).
 - **No text.** No title, no caption, no logo, not even on a brand collaboration.
 - **A candid, mid-action frame grab** from the episode's own joke, as if paused on the show. Each episode a
-  different moment and a different composition: repeating the same posed group across episodes was rejected as
-  "they look very similar in action".
-- **All the characters the director names,** faces large, every face inside the centre 3:4 crop (13-87% of the
+  different moment and a different composition: the same posed group on every cover makes a series look samey.
+- **All the characters the user names,** faces large, every face inside the centre 3:4 crop (13-87% of the
   height) so the profile grid never cuts one.
 - **Side characters do something ordinary,** not mug at the camera.
 - **Send each cover as its own file.** Two covers side by side look square and read as a broken aspect ratio.
-- Label variants clearly and confirm which one the director means before copying anything anywhere.
+- Label variants clearly and confirm which one the user means before copying anything anywhere.
 
 ## Likeness is everything
 
-The cover is judged on faces at full size. "Likeness is a huge issue" came from a cover whose references mixed
-generated plates with real photos.
+The cover is judged on faces at full size, and it is the first thing people see.
 
 - **References: real-face sheets only** (show regulars from the library, guests cut fresh from real footage as
-  large crops) plus one real still of the room. The director's own photo of the guest's look for outfit, glasses
+  large crops) plus one real still of the room. The user's own photo of the guest's look for outfit, glasses
   and hair.
 - **Never a generated image in the references,** not a plate, not a take frame, not a previous cover. A generated
   cover passed back as a composition reference re-copied its own drifted faces exactly.

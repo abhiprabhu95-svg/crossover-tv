@@ -1,13 +1,20 @@
 # Crossover-TV
 
-A Claude Code skill for live-action AI "guest walks into a sitcom" episodes: a mythic king joins The Office, a CID
-officer solves Terry's stolen yogurt in Brooklyn 99, a Bollywood star turns out to be Barney's secret brother in
-How I Met Your Mother. Real faces, mannerisms and voices come from references; the prompt only directs.
+A Claude Code skill for live-action AI "guest walks into a show" videos: any celebrity, character or original
+guest dropped into any TV show, with real faces, mannerisms and voices carried by references and original
+dialogue directed by timed prompts.
 
-It is the whole method behind a run of crossover reels, written down: the writers' room, the hook frame, the
-reference rules that hold likeness, the eyeline gate that stops wasted takes, plate-first continuity, prompts for
-MAGI-2, MiniMax H3 and Kling, take review, assembly and the cover. It ships with show packs for The Office,
-Brooklyn 99 and HIMYM, and a guide for taking it to any other show.
+Any guest, any show. The skill is a toolkit, not a list of past episodes:
+
+- **A formula-driven writers' room.** It researches the guest, reads the show's comic engines, collides them through
+  14 comedy formulas and 9 structures, tests every premise, punches up the lines, and scores each pitch with a
+  critic that rejects anything re-skinned from an example. Scripts are original every time.
+- **Any show.** A guide for reading any format (mockumentary, single-cam, multi-cam, drama, procedural, reality) and
+  mapping its cast to comic jobs. Packs for The Office, Brooklyn 99 and HIMYM are included as worked examples.
+- **Likeness and continuity that hold.** Real-face sheets, voice references, scene maps, an eyeline gate that stops
+  wasted takes, plate-first continuity.
+- **Model-agnostic production.** Prompts and notes for start-frame and reference-to-video models (tested on MAGI-2,
+  MiniMax H3, Kling 4, Nano Banana, Seedream), take review, assembly and the 9:16 cover.
 
 This file is for you. `skills/crossover-tv/SKILL.md` is what Claude reads.
 
@@ -16,7 +23,7 @@ This file is for you. `skills/crossover-tv/SKILL.md` is what Claude reads.
 **References carry identity, the prompt carries direction.** Every speaking character gets a real-face sheet, a
 look image, a 4-6 s clip of them talking and that clip's own audio. Every scene gets a floor plan, named camera
 setups and a computed eyeline for every line, gated on a cheap still before any video is paid for. Clips are
-generated one at a time, each reviewed for face, gaze, words and stray sound before the director sees it. Nothing
+generated one at a time, each reviewed for face, gaze, words and stray sound before you see it. Nothing
 is generated before the pitch and the script are approved.
 
 ## Install
@@ -59,8 +66,8 @@ Episodes and the reusable cast library live under `CROSSOVER_HOME` (default `~/V
 
 Type `/crossover-tv` in Claude Code, or ask: "make an Office episode where <guest> joins Dunder Mifflin".
 
-1. Claude pitches guest x show x zone, the hook frame and the beats, with options per joke, each scored by a critic
-   pass. You approve, then approve the script.
+1. Claude asks for the brief, researches the guest, and pitches three premises from three different formulas, each
+   with a hook frame, beats, sample lines and critic scores. You approve one, then the full script.
 2. It builds references: real-face sheets, looks and voice clips (it asks before downloading a new source).
 3. It writes the scene map and eyelines, makes a plate per camera setup, and shows you each plate.
 4. One clip at a time: it names the model and the price, generates on your yes, reviews the take and shows it.
@@ -68,26 +75,13 @@ Type `/crossover-tv` in Claude Code, or ask: "make an Office episode where <gues
 
 ## Show packs
 
-| Show | Format | Runs |
-|---|---|---|
-| The Office (US) | mockumentary | 7 |
-| Brooklyn Nine-Nine | single-cam | 3 |
-| How I Met Your Mother | multi-cam | 2 |
+| Show | Format |
+|---|---|
+| The Office (US) | mockumentary |
+| Brooklyn Nine-Nine | single-cam |
+| How I Met Your Mother | multi-cam |
 
 Any other show: `skills/crossover-tv/reference/show-adaptation.md`.
-
-## Keeping it updated
-
-The skill is meant to learn. After an episode, Claude adds what it learned to `reference/lessons-log.md` and to
-the doc where the rule belongs, and notes it in `CHANGELOG.md`. Then:
-
-```bash
-git add -A
-git commit -m "Lessons from <episode>"
-git push
-```
-
-See `UPDATING.md` for the conventions.
 
 ## Using it responsibly
 

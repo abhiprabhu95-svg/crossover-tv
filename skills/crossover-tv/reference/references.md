@@ -8,7 +8,7 @@ in this file is free except the time it takes, and it is where likeness is won o
 | Reference | Job | How to pick it |
 |---|---|---|
 | **Real-face sheet** | Facial identity. Goes into every plate, every clip and every cover. | 3-6 large crops of the real person's face from real footage, one person, different angles, built with `facesheet.py`. |
-| **Look image** | Costume, hair, the character as seen in this world. | One clean frame, face visible, other people cropped out. For a guest: the exact outfit the director picked (one era, one look). |
+| **Look image** | Costume, hair, the character as seen in this world. | One clean frame, face visible, other people cropped out. For a guest: the exact outfit the user picked (one era, one look). |
 | **Speaking clip, 4-6 s** | Mannerisms, expression range, delivery. | One person on screen, already talking at frame 1, in the mood of the scene, no cutaways. |
 | **Audio of that same clip** | Voice. | Demuxed from the clip above (`refs.py clip` writes both). Never a different recording. |
 
@@ -25,12 +25,11 @@ python scripts/facesheet.py sheet faces/guest/real-face-sheet.jpg faces/guest/c0
 ```
 
 - Large crops (a face fills most of each panel), from real footage or real photos. Never from a generated image.
-- Every recurring cast member gets one: a show regular referenced only through a generated plate drifted
-  ("Jim likeness is lost in the last beat. completely gone").
+- Every recurring cast member gets one: a show regular referenced only through a generated plate drifts too.
 - Clean source. A webcam or interview frame with tinted glasses is still better than a generated face; say in the
   prompt which glasses, hair and outfit to take from the look image instead.
-- Match the era. A show regular's face sheet comes from the seasons the director picked (Jake clean-shaven needs
-  a clean-shaven sheet; Michael seasons 3-4 has fuller hair than season 1).
+- Match the era. A show regular's face sheet comes from the seasons the user picked (a clean-shaven era needs a
+  clean-shaven sheet; hair and weight change across seasons).
 - Describe what the model keeps getting wrong, in plain physical words, next to the sheet: "a very broad, round,
   heavy face, full cheeks, voluminous hair past the ears; not slimmed, not younger".
 - A guest's look from glamour photos (club flash, retouched skin) pastes in like a bad photoshop. Build a
@@ -53,7 +52,7 @@ python scripts/facesheet.py sheet faces/guest/real-face-sheet.jpg faces/guest/c0
 - **Video plus audio, not audio alone,** for a guest whose manner matters: audio-only did not carry a drawl.
 - **Never ask a referenced voice to whisper.** It loses the timbre. "Quiet, in his own low voice, not a whisper."
 - **Deep or unusual voices:** if the character's voice is not the actor's interview voice (a masked villain),
-  use a reference of the voice the director wants and measure the pitch of the take against it.
+  use a reference of the voice the user wants and measure the pitch of the take against it.
 - **Voice-change tools garble shouted or non-English lines.** Prefer real angry clips as references and keep the
   generated voice.
 - Some models do not take a voice reference at all (see `models.md`): describe the voice in plain words and say
@@ -63,7 +62,7 @@ python scripts/facesheet.py sheet faces/guest/real-face-sheet.jpg faces/guest/c0
 
 ```
 $CROSSOVER_HOME/_library/<show>/<character>/   look.jpg, real-face-sheet.jpg, voice.mp4, voice.mp3, source.json
-$CROSSOVER_HOME/_library/guests/<guest>/        same, plus the director's own photos when they supply them
+$CROSSOVER_HOME/_library/guests/<guest>/        same, plus the user's own photos when they supply them
 ```
 
 Every keeper gets a `source.json`: URL, seconds, what it is used for, the words spoken in the reference (so the

@@ -1,6 +1,6 @@
 {
   "name": "crossover-tv",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Live-action AI \"guest walks into a sitcom\" episodes: real faces and voices from references, direction from timed prompts. Writers' room, eyeline gating, plates, MAGI-2 / MiniMax H3 / Kling prompts, review, assembly and covers. Show packs for The Office, Brooklyn 99 and HIMYM; adapts to any show.",
   "author": { "name": "Crossover-TV" },
   "keywords": ["video", "ai-video", "sitcom", "crossover", "parody", "minimax", "magi-2", "higgsfield"]

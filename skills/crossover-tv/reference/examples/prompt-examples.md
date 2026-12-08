@@ -1,6 +1,9 @@
-# Proven prompts
+# Prompt examples
 
-The prompts that made the director's 34.7 s cut, verbatim. Model: MiniMax H3, reference-to-video, 16:9, 24 fps,
+> **For prompt structure only.** Real prompts from finished clips, kept to show the anatomy, the reference jobs
+> and the timing syntax. Never reuse their premises, guests, jokes or lines: every script comes from `writing.md`.
+
+The prompts that made the user's 34.7 s cut, verbatim. Model: MiniMax H3, reference-to-video, 16:9, 24 fps,
 audio on. Copy the structure; change the cast, lines and timings.
 
 ## 1. Entrance, intro and reaction (15 s, 3 shots, 1 speaker)
@@ -82,13 +85,13 @@ No extra dialogue or voices. Do not show harm, abduction or an action sequence: 
 ## 4. The first attempt, kept as a warning (15 s, 4 shots, 2 speakers + reaction)
 
 Came out well overall, but Raavan's line and Jim's reaction were wrong: too much for the last six seconds.
-It also used "Image 1" wording; the director asked for `@image1` tags from then on.
+It also used "Image 1" wording; the user asked for `@image1` tags from then on.
 Timings were 0-2.5 entrance, 2.5-9 Michael's line, 9-12.3 Raavan "I will need ten desks", 12.3-15 Jim.
 The fix was prompt 1 (Raavan silent) plus prompt 2 (Raavan's line in its own 7.8 s shot).
 
 ## What the finished edit kept
 
-Order in the director's cut: Michael intro two-shot, Jim look, Raavan talking head, Dwight talking head,
+Order in the user's cut: Michael intro two-shot, Jim look, Raavan talking head, Dwight talking head,
 Michael's office cold close. The door walk-in was trimmed, so the video opens on Michael already talking.
 1920x1080, 30 fps, burned-in phrase captions, sound levelled by hand afterwards.
 

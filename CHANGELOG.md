@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0 · 2026-12-08
+
+- New formula-driven writers' room: brief, guest dossier with universality and comic-charge scoring, show engine,
+  collisions, six premise tests, beat sheet, hook frame, line punch-up passes, five-axis critic with an originality
+  check, and a fixed pitch format. Anti-anchoring rules stop pitches being built from earlier episodes.
+- New `reference/formulas.md`: 14 collision formulas, 9 structures, buttons and role casting, with invented
+  placeholder illustrations only.
+- Removed the personal episode history (lessons log, past scripts, guest lists in the show packs) and the
+  maintainer workflow from the skill; rules kept, stated generally.
+- Production rules are now overridable defaults with their reasons; approval mode is asked, not assumed.
+- Models chosen by capability first, with the tested models as notes. Prompt examples moved to
+  `reference/examples/`, marked as structure only.
+
 ## 1.0.0 · 2026-12-06
 
 First public version, from twelve episodes across The Office, Brooklyn 99 and How I Met Your Mother.

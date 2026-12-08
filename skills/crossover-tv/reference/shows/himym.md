@@ -1,7 +1,5 @@
 # Show pack: How I Met Your Mother
 
-Run twice (a celebrity booking in the apartment, a star as Barney's secret brother at MacLaren's).
-
 ## World line
 
 `live-action fictional AI comedy parody of How I Met Your Mother`, Manhattan, late 2000s (seasons 3-4 look).
@@ -14,7 +12,7 @@ Run twice (a celebrity booking in the apartment, a star as Barney's secret broth
   line; reactions are a hard cut to a medium.
 - Flat, bright, even stage light with warm practicals. Rich warm wood and red tones, slightly soft 2000s TV image.
 - **Sound: the real show has a laugh track. It is never generated.** Clips are laugh-free; laughs are laid in the
-  edit only when the director asks. Generated takes on this show leak chuckles, murmurs and music from the
+  edit only when the user asks. Generated takes on this show leak chuckles, murmurs and music from the
   laugh-track era: clean every take, head included.
 - Performances: Barney sells every line, fast; Ted earnest; Marshall warm and deadpan; Lily sharp looks.
 

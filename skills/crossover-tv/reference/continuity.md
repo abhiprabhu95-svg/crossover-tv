@@ -12,11 +12,10 @@ it and decide what is behind each camera **before** any plate.
 
 - Opposite (reverse) angles must show different walls. Two setups in one room never share the same door, window
   or framed print behind them.
-- Check where things are: the TV, the door, the counter, who sits where. "Make sure spatial awareness is
-  maintained in terms of where the tv is" was a correction, after a reverse put the room on the wrong side.
-- When a scene's geography is wrong, change the staging, not the plate. A reception three-shot put the receptionist
-  outside her own counter; the fix was a single of the accuser outside the conference room, blinds shut, and the
-  accused's existing reaction shot.
+- Check where things are: the TV, the door, the counter, who sits where. A reverse that puts the room on the wrong
+  side is the classic break.
+- When a scene's geography is wrong, change the staging, not the plate. Often the fix is fewer people in the frame: two singles
+  instead of a three-shot that cannot be staged on the plan.
 
 ## 2. Scene map
 
@@ -34,8 +33,8 @@ Write `scene-map.md` in the episode folder (template in `templates/scene-map.md`
 
 ## 3. Eyelines: the gate before any paid video
 
-A speaker playing his line out into empty space, or at the wrong person, wastes a take. The director's words:
-"cant waste credits for this silly mistake". Mandatory before ANY paid video:
+A speaker playing his line out into empty space, or at the wrong person, wastes a take, and it is the most common
+avoidable waste. Mandatory before ANY paid video:
 
 1. `eyelines.json` beside the scene map: every seat, every camera position, every line's listener
    (format in `templates/eyelines.json`).
@@ -46,7 +45,7 @@ A speaker playing his line out into empty space, or at the wrong person, wastes 
 4. On start-image models (MAGI-2, Kling) the plate's gaze IS the clip's gaze. Asking for a turn in the prompt
    overshoots (asked to come +19 to centre, it landed at -37). Prompt "keeps looking exactly where the start image
    looks", and still name the listener.
-5. After the take: `eyeline.py gate --takes` plus eye crops every half second, before the director sees it.
+5. After the take: `eyeline.py gate --takes` plus eye crops every half second, before the user sees it.
    Tinted glasses, profiles and wide shots fool the measurement: judge those by eye and say so.
 
 Staging that holds an eyeline:
@@ -55,7 +54,7 @@ Staging that holds an eyeline:
   each other, chest-up two-shot. Lock it in the prompt: "his head, eyes and pupils stay aimed at <name>'s eyes
   every second, never at the camera, never into space."
 - **Shot and reverse shot:** each person square to their camera, eyes just beside the lens on the side of the other
-  person. A guest turned 30-40 degrees to the side read as "looking towards the side".
+  person. A guest turned 30-40 degrees to the side reads as looking away.
 - **One sits, one stands:** shoot singles from each other's eye height (low on the stander, high on the sitter);
   the sitter's gaze is visibly UP. No over-the-shoulder with heads at equal height.
 - **A single looking both ways** across a scene needs a left plate AND a right plate.
@@ -67,7 +66,7 @@ Staging that holds an eyeline:
 Never submit all the clips of a scene at once.
 
 1. **Plate per setup,** generated fresh from the real-face sheets, the look images and a real frame of the set,
-   approved by the director before any video.
+   approved by the user before any video.
 2. **Anchor clip first:** the hardest clip in each setup (the prop action, the costume change). Review it.
 3. **Plate the rest from it:** pull a neutral frame with `refs.py still` into `plates/`, and give it to every other
    clip in that setup as the first image, "the exact frame this shot must match: reproduce this camera position,
@@ -87,9 +86,8 @@ Plate rules:
 - **Clean frame:** "no logos, watermarks or text". Things the model loves to add uninvited: a person in an empty
   foreground chair, a dark shoulder at the frame edge, people behind blinds at the wrong scale (people seen through
   blinds must be small and far), extra heads, a table in front of a talking head.
-- **Wardrobe follows the script, then the moderation.** A uniform with a gun holster was flagged twice on one
-  model; the director switched the character to his normal suit, and every plate with the uniform was redone
-  before its clip.
+- **Wardrobe follows the script, then the moderation.** Uniforms with holsters, weapons or badges get flagged on
+  some models. Prefer the character's everyday clothes; if wardrobe changes, redo every plate that shows it.
 - **Must-pass pose plates** for a big gesture (fist pump, raised palm): one plate per pose, gated for eyeline and
   likeness, passed as "the video must pass through @image2 first and then @image3", with times. End the last pose on
   the first pose of the next shot so the cut joins on the action.
@@ -99,7 +97,7 @@ Plate rules:
 `python scripts/continuity.py takes/a.mp4@0:3.6 takes/b.mp4@0:1.6 takes/c.mp4` puts the clips side by side in
 story order (first, middle and last frame of the part used). Read across each row and down each cut point: same
 room for the same setup, opposite eyelines across the cut, props and wardrobe matching, light from the same side.
-A mismatch is reported as a break and fixed before the director sees it.
+A mismatch is reported as a break and fixed before the user sees it.
 
 Talking heads are exempt from matching each other (each person has their own interview spot) but match themselves
 across scenes: reuse that person's talking-head plate.

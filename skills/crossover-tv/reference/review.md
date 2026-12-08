@@ -1,6 +1,6 @@
 # Reviewing a take
 
-Every take is reviewed before the director sees it. Report per shot what held and what broke, plainly. One retake
+Every take is reviewed before the user sees it. Report per shot what held and what broke, plainly. One retake
 changes one thing.
 
 ## The routine
@@ -17,8 +17,8 @@ the edit). Then:
    invented napkins), the last shot is the one asked for, no hidden cut.
 2. **Eyes.** `eyeline.py gate --takes` and eye crops every half second. Reject a take whose gaze drifts off the
    listener or lands in the lens when it should not.
-3. **Words.** The transcript against the line. Names are often transcribed wrong ("A regent" for "Arijit"):
-   re-run with a larger model and a name hint, then let the director judge by ear.
+3. **Words.** The transcript against the line. Names are often transcribed wrong:
+   re-run with a larger model and a name hint, then let the user judge by ear.
 4. **Sound.** Listen to the WHOLE clip, head included: laughter, chuckles, music beds, murmurs, a second voice. A
    chuckle at the head slipped past tail-only checks twice. Strip a music or chatter bed with
    `demucs --two-stems vocals -n htdemucs` and remux the vocals; re-check.
@@ -57,10 +57,10 @@ voices are judged by ear. Say plainly what could not be checked.
 | Stretched or partial word mispronounced | Have the whole word spoken; cut in on the syllable. |
 | A hyphen or ellipsis becomes a pause | Spell it as one word; one breath. |
 | Non-English line split into chunks | Expected on H3; plan the cut around it, or try MAGI-2. |
-| Proper name slightly off | Judge by ear; respell inside the line on the retake if the director asks. |
+| Proper name slightly off | Judge by ear; respell inside the line on the retake if the user asks. |
 | Laughter, music or murmurs in the take | Strip with demucs and re-check; next prompt repeats "no laughter, no music". |
 | Mask mouth or rigid prop animates | Expected on H3; cut around it or composite. |
 | Screen must show real footage | Never generate it: `screen_replace.py`. |
 | Product label or small print garbled | Composite the real artwork locally. |
-| Flagged by moderation | Refunded. Change the staging or the wardrobe, never disguise the reference. Tell the director. |
+| Flagged by moderation | Refunded. Change the staging or the wardrobe, never disguise the reference. Tell the user. |
 | Unplanned crash zoom | It often helps; report it. Planned zooms go in the timeline. |

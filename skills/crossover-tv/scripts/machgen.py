@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlsplit
 
 API = "https://api.machgen.ai/api/v0"
 MODEL = "MiniMax-H3"
@@ -51,11 +52,19 @@ def api_key():
     return key.strip()
 
 
+def auth_for(url):
+    """The key goes to Machgen over https and nowhere else: finished videos can sit on another company's server."""
+    u = urlsplit(url)
+    host = (u.hostname or "").lower()
+    ours = u.scheme == "https" and (host == "machgen.ai" or host.endswith(".machgen.ai"))
+    return {"Authorization": "Bearer " + api_key()} if ours else {}
+
+
 def call(method, path, **kw):
     import requests
     headers = kw.pop("headers", {})
-    headers["Authorization"] = "Bearer " + api_key()
     url = path if path.startswith("http") else API + path
+    headers.update(auth_for(url))
     r = requests.request(method, url, headers=headers, timeout=kw.pop("timeout", 120), **kw)
     if r.status_code >= 400:
         try:
@@ -256,7 +265,7 @@ def cmd_wait(a):
     url = (st.get("task_output") or {}).get("video")
     out = Path(a.out or f"{task_id}.mp4")
     out.parent.mkdir(parents=True, exist_ok=True)
-    with requests.get(url, headers={"Authorization": "Bearer " + api_key()}, stream=True, timeout=600) as r:
+    with requests.get(url, headers=auth_for(url), stream=True, timeout=600) as r:
         r.raise_for_status()
         with out.open("wb") as fh:
             for chunk in r.iter_content(1 << 20):
